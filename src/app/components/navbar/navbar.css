@@ -1,0 +1,31 @@
+.navbar {
+  background-color: #fff;
+  padding: 16px 28px 16px 12px;
+  border-bottom: 1px solid #E2E8F0;
+  padding-right: 28px;
+}
+
+.navbar-logo img {
+height: 40px;
+}
+
+.active{
+color: #3B5AC2;
+}
+
+.nav-link.active {
+  font-weight: 600;
+  color: #3B5AC2;
+}
+
+.nav-link {
+  padding: 10px 8px 10px 6px !important;
+}
+
+.nav-item {
+  cursor: pointer;
+}
+
+.nav-item i{
+  font-size: 20px;
+}
